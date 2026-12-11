@@ -66,8 +66,7 @@ Advertising or facilitating the sale of children, including illegal adoption or 
 Content that promotes or supports trafficking, or that helps traffickers avoid
 detection
 5. Safeguards built into AftA
-To reduce risk across our features, we apply the following measures. [Edit this list so it
-reflects only what is actually implemented.]
+To reduce risk across our features, we apply the following measures:
 Course review: courses and shared resources are subject to review and removal if
 they violate this policy
 Live streams: live content is monitored through user reports and, where available,
@@ -84,20 +83,20 @@ sensitive material appropriately
 If you see content or behavior that breaks this policy, report it right away.
 In the app: use the Report option on any profile, post, course, comment, live stream, or
 message. Reports can be made without notifying the person you are reporting.
-By email: [safety@yourdomain.com]
-Child safety contact: [Name or title], reachable at [email address]
+By email: info@afta.app
+Child safety contact: reachable at info@afta.app
 If someone is in immediate danger, contact your local emergency services first.
 3 / 5
 If you or someone you know is a victim of sexual assault or trafficking, you are not to
 blame, and help is available. Please contact local emergency services or a trusted support
 organization. Examples include:
 Nigeria: National Agency for the Prohibition of Trafficking in Persons (NAPTIP) and
-the Nigeria Police Force. [Confirm current contact details before publishing.]
+the Nigeria Police Force.
 United States: National Human Trafficking Hotline (1-888-373-7888) and the National
 Sexual Assault Hotline (RAINN, 1-800-656-4673)
 Reporting child sexual abuse material: NCMEC CyberTipline (report.cybertip.org) or
 your national hotline through INHOPE (inhope.org)
-[Add support resources for each country where AftA is available.]
+
 Please do not share, forward, or download suspected CSAM when reporting it. Describe
 where you saw it and let us handle the rest.
 7. How we respond
@@ -123,7 +122,7 @@ retaliation against reporters.
 We treat people who have experienced sexual violence or exploitation with respect. We
 prioritize removing content that depicts or exposes them, and we do not allow users to
 share identifying details of survivors, particularly minors, without consent. Survivors can
-contact us at [safety@yourdomain.com] to request removal of content about them.
+contact us at info@afta.app to request removal of content about them.
 9. Educational and journalistic content
 We understand that some courses and discussions may cover child protection, sexual
 violence prevention, or anti-trafficking awareness. Educational, awareness, and survivor
@@ -132,10 +131,7 @@ victims. Content that shows or facilitates abuse is never allowed, whatever the 
 purpose.
 10. Legal compliance
 AftA complies with the laws that apply to our operations, including child protection,
-cybercrime, and anti-trafficking laws in the countries where we operate. [Have legal
-counsel confirm which laws apply, for example the Nigerian Child's Rights Act, the
-Cybercrimes Act, and the Trafficking in Persons (Prohibition) Enforcement and
-Administration Act, plus laws in other markets.] Where the law requires us to report, we
+cybercrime, and anti-trafficking laws in the countries where we operate.Where the law requires us to report, we
 do so.
 11. Training and review
 Our moderation and support teams receive regular training on recognizing and
@@ -144,5 +140,4 @@ We review this policy at least [annually], and whenever our features or the law
 change.
 12. Contact
 For questions about this policy or to raise a safety concern:
-[Company name] Email: [safety@yourdomain.com] Child safety point of contact: [Name
-/ role, email] Address: [Company address
+AftA Email: info@afta.app
